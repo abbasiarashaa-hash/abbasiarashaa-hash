@@ -1,38 +1,51 @@
-# Hi, I'm Arash 👋
+# Hey! I'm Arash 👋
 
-### Aspiring Game Software Engineer
+### C# Developer | Aspiring Game Software Engineer
 
-I'm a C# developer interested in game development, software engineering, and artificial intelligence.
+Interested in **Game Development**, **Software Engineering**, and **Artificial Intelligence**.
 
-I enjoy understanding how systems work under the hood and turning ideas into practical projects.
+I enjoy understanding how systems work under the hood and turning what I learn into practical projects.
 
-## 🎯 About Me
+---
 
-- Focused on C# and game development.
-- Interested in gameplay programming, software architecture, and AI.
-- Exploring Unity and building practical projects.
-- Currently expanding my knowledge of Git, Python, and intelligent systems.
+## 👨‍💻 About Me
+
+- Building projects with C# and Unity.
+- Interested in gameplay programming, software design, and AI.
+- I enjoy learning concepts from first principles.
+- Exploring Python and AI fundamentals.
 
 ## 🛠️ Technologies & Tools
 
-- **Programming:** C#
-- **Game Development:** Unity
-- **Tools:** Git, GitHub, Visual Studio
-- **Currently Exploring:** Python and AI
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 
 ## 🚀 Featured Projects
 
 ### [MathAssistant](https://github.com/abbasiarashaa-hash/MathAssistant)
 
-A C# project focused on mathematical types and operations, including fractions, rational numbers, arithmetic, and simplification.
+A C# project focused on mathematical types and operations.
+
+**Highlights:**
+- Fraction and Rational types
+- Arithmetic and comparison operators
+- Fraction simplification
+- Object-oriented design
 
 ## 📚 Currently Learning
 
+- Python and AI fundamentals
 - Advanced C# and software design
 - Unity 3D game development
-- Version control and collaborative workflows with Git
-- Python and AI fundamentals
+- Git workflows and version control
 
 ---
 
-*Always learning, experimenting, and building.*
+### 💡 My Philosophy
+
+Understand the concepts. Build the systems. Keep improving.
+
+*Thanks for visiting my profile!*
