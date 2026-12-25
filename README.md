@@ -15,7 +15,7 @@ I enjoy understanding how systems work under the hood and turning what I learn i
 - Exploring Python and AI fundamentals.
 - I enjoy learning concepts from first principles and applying them through practical projects.
 
-## 🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools I've Worked With
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
